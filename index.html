@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day ,One task at a time.</p>
+    </header>  
+    <main> <div class="tasks-container">
+
+        <section>
+            <h2>Add a New Task</h2>
+            
+            <form>
+            <label for="task-title">Task title:</label>
+            <input type="text" id="task-title" required>
+            <label for="due-date">Due Date:</label>
+            <input type="date" id="due-date" required>
+
+            <label for="priority">priority:</label>
+                <select id="priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+            <button type="button">Add Task</button>
+
+            </form>
+            <div>
+                <button type="button" class="filter-btn" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="active">Active</button>
+                <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+        </section>
+           
+        <section>
+            <h2>My Tasks</h2>
+            <ul>
+                <li  class="task-item">
+                     <input type="checkbox"> 
+                     <h3>Learn HTML</h3>
+                     <p>Due Date: 2026-12-30</p>
+                     <p class="task-status">Status: Active</p>
+                     <p class="priority-high">Priority: High</p>
+                     <button type="button" class="edit-btn">Edit</button>
+                     <button type="button" class="complete-btn">Complete</button>
+                     <button type="button" class="delete-btn">Delete</button>
+                     
+                </li>
+                <li class="task-item">
+    <input type="checkbox">
+    <h3>Learn CSS</h3>
+    <p>Due Date: 2026-12-31</p>
+    <p class="task-status">Status: Active</p>
+    <p class="priority-high">Priority: High</p>
+    <button type="button" class="edit-btn">Edit</button>
+    <button type="button" class="complete-btn">Complete</button>
+    <button type="button" class="delete-btn">Delete</button>
+</li>
+
+<li class="task-item">
+    <input type="checkbox">
+    <h3>Practice JavaScript</h3>
+    <p>Due Date: 2027-01-02</p>
+    <p class="task-status">Status: Active</p>
+    <p class="priority-medium">Priority: Medium</p>
+    <button type="button" class="edit-btn">Edit</button>
+    <button type="button" class="complete-btn">Complete</button>
+    <button type="button" class="delete-btn">Delete</button>
+</li>
+
+<li class="task-item completed">
+    <input type="checkbox">
+    <h3>Complete Assignment</h3>
+    <p>Due Date: 2027-01-03</p>
+    <p class="task-status">Status: Completed</p>
+    <p class="priority-high">Priority: High</p>
+    <button type="button" class="edit-btn">Edit</button>
+    <button type="button" class="complete-btn">Complete</button>
+    <button type="button" class="delete-btn">Delete</button>
+</li>
+
+<li class="task-item">
+    <input type="checkbox">
+    <h3>Read a Book</h3>
+    <p>Due Date: 2027-01-04</p>
+    <p class="task-status">Status: Active</p>
+    <p class="priority-low">Priority: Low</p>
+    <button type="button" class="edit-btn">Edit</button>
+    <button type="button" class="complete-btn">Complete</button>
+    <button type="button" class="delete-btn">Delete</button>
+</li>
+                
+            </ul>
+        </section>
+    </div>
+    </main>
+    <footer>
+        <p>My Daily Tasks &copy; 2026</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
