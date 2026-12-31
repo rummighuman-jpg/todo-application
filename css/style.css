@@ -186,3 +186,8 @@ select:focus {
 .completed p {
     text-decoration: line-through;
 }
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+    }
+}
